@@ -349,8 +349,8 @@
         "ES"
       ],
       "fase": "resposta",
-      "situacao": "Em 24/11, o rio Muqui do Sul subiu mais de 4 metros e inundou bairros de Mimoso do Sul, no Sul do estado. Cerca de 500 pessoas tiveram que sair de casa, segundo a prefeitura, e moradores isolados foram resgatados. Três pacientes em tratamento foram levados de helicóptero porque as estradas ficaram bloqueadas. Sete municípios decretaram situação de emergência: Apiacá, Mimoso do Sul, Jaguaré, Guaçuí, Cachoeiro de Itapemirim, Nova Venécia e Santa Leopoldina. A Defesa Civil prevê mais chuva forte, com 70 a 100 mm na quinta-feira, 26/11. Em Alfredo Chaves, na região serrana, um temporal no domingo, 22/11, causou alagamentos e deslizamentos em São Bento de Urânia e localidades vizinhas. A prefeitura decretou emergência por 180 dias em 24/11. A estimativa preliminar da Defesa Civil municipal é de 1.176 pessoas afetadas.",
-      "data": "2026-11-25",
+      "situacao": "Em 24/11, o rio Muqui do Sul subiu mais de 4 metros e inundou bairros de Mimoso do Sul, no Sul do estado. Cerca de 500 pessoas tiveram que sair de casa, segundo a prefeitura, e moradores isolados foram resgatados. Três pacientes em tratamento foram levados de helicóptero porque as estradas ficaram bloqueadas. Sete municípios decretaram situação de emergência: Apiacá, Mimoso do Sul, Jaguaré, Guaçuí, Cachoeiro de Itapemirim, Nova Venécia e Santa Leopoldina. A Defesa Civil prevê mais chuva forte, com 70 a 100 mm na quinta-feira, 26/11. Em Alfredo Chaves, na região serrana, um temporal no domingo, 22/11, causou alagamentos e deslizamentos em São Bento de Urânia e localidades vizinhas. A prefeitura decretou emergência por 180 dias em 24/11. A estimativa preliminar da Defesa Civil municipal é de 1.176 pessoas afetadas. Segundo boletim da Defesa Civil estadual das 6h de 28/11, 102 pessoas seguem fora de casa em dez municípios: 92 desalojados e 10 desabrigados. Apiacá tem o maior número, com 35 pessoas. A previsão é de mais chuva a partir de 29/11 no Sul e no Caparaó.",
+      "data": "2026-11-28",
       "quem": [
         {
           "nome": "Defesa Civil do Espírito Santo",
@@ -388,6 +388,16 @@
         {
           "titulo": "Chuva no ES: sete municípios já decretaram situação de emergência (24/11/2026)",
           "url": "https://www.agazeta.com.br/clima/chuva-no-es-sete-municipios-ja-decretaram-situacao-de-emergencia-1126",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Com redução das chuvas, ES ainda tem 102 pessoas fora de casa (A Gazeta, 28/11/2026)",
+          "url": "https://www.agazeta.com.br/clima/com-reducao-das-chuvas-es-ainda-tem-102-pessoas-fora-de-casa-1126",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Após temporais, ES ainda tem 102 pessoas fora de casa e previsão de mais chuva (Folha Vitória, 28/11/2026)",
+          "url": "https://www.folhavitoria.com.br/tempo/apos-temporais-es-ainda-tem-102-pessoas-fora-de-casa-e-previsao-de-mais-chuva/",
           "tipo": "imprensa"
         }
       ]
