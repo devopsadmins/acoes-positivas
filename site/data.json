@@ -403,6 +403,54 @@
       ]
     },
     {
+      "id": "mg-chuvas",
+      "nome": "Temporal na Zona da Mata mineira",
+      "tipo": "enchente",
+      "ufs": [
+        "MG"
+      ],
+      "fase": "resposta",
+      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva.",
+      "data": "2026-11-29",
+      "quem": [
+        {
+          "nome": "Defesa Civil de Minas Gerais",
+          "faz": "Acompanha os municípios atingidos e emite alertas de chuva e de risco geológico.",
+          "url": "https://www.defesacivil.mg.gov.br/",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Corpo de Bombeiros Militar de Minas Gerais",
+          "faz": "Faz resgates em áreas alagadas e socorre famílias em imóveis atingidos.",
+          "url": "https://www.bombeiros.mg.gov.br/",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Prefeitura de Juiz de Fora",
+          "faz": "Mantém equipes da Defesa Civil e da limpeza urbana nas ruas, desobstruindo vias e galerias e interditando imóveis em risco.",
+          "url": "https://www.pjf.mg.gov.br/",
+          "tipo": "governo"
+        }
+      ],
+      "como_ajudar": [
+        "Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).",
+        "Cadastre o CEP para receber alertas da Defesa Civil por SMS: mande o CEP para 40199.",
+        "Não volte a imóveis interditados enquanto durar a chuva e doe só por canal oficial da prefeitura ou de entidade conhecida."
+      ],
+      "fontes": [
+        {
+          "titulo": "Matias Barbosa (MG) decreta situação de emergência e suspende aulas (Agência Brasil, 29/11/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo (Agência Brasil, 29/11/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
       "id": "ba-temporais",
       "nome": "Temporais na Bahia",
       "tipo": "enchente",
