@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -533,8 +533,8 @@
         "PA"
       ],
       "fase": "resposta",
-      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida.",
-      "data": "2026-11-27",
+      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida. Em 27/11, Santarém decretou emergência em saúde pública por causa da fumaça dos incêndios florestais, por 180 dias. Segundo a prefeitura, a cidade já soma 172 atendimentos ligados à fumaça em 2026, e a Ufopa classificou a qualidade do ar como muito ruim.",
+      "data": "2026-11-28",
       "quem": [
         {
           "nome": "Defesa Civil Nacional (MIDR)",
@@ -595,6 +595,16 @@
           "titulo": "Reconhecida emergência em 65 cidades afetadas por desastres (MIDR, 27/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-65-cidades-afetadas-por-desastres",
           "tipo": "oficial"
+        },
+        {
+          "titulo": "Santarém decreta emergência em saúde pública devido aos impactos da fumaça de incêndios florestais (Prefeitura de Santarém, 28/11/2026)",
+          "url": "https://santarem.pa.gov.br/noticias/saude/santarem-decreta-emergencia-em-saude-publica-devido-aos-impactos-da-fumaca-de-incendios-florestais-huz0ix",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Santarém decreta emergência por fumaça de queimadas (g1, 27/11/2026)",
+          "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/27/santarem-decreta-emergencia-por-fumaca-de-queimadas-apos-169-casos-de-intoxicacao-crianca-esta-na-uti-em-estado-grave.ghtml",
+          "tipo": "imprensa"
         }
       ]
     },
