@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-11-30",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -404,13 +404,13 @@
     },
     {
       "id": "mg-chuvas",
-      "nome": "Temporal na Zona da Mata mineira",
+      "nome": "Temporais em Minas Gerais",
       "tipo": "enchente",
       "ufs": [
         "MG"
       ],
       "fase": "resposta",
-      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva.",
+      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva. No Sul de Minas, Poços de Caldas recebeu cerca de 120 mm de chuva em menos de duas horas na noite de 28/11. Segundo a Defesa Civil municipal, são 25.051 pessoas afetadas, 22 desalojadas e 50 casas danificadas, além de cinco escolas públicas. Não houve feridos. A prefeitura decretou situação de emergência por 180 dias em 29/11 e mobilizou mais de 400 servidores e voluntários.",
       "data": "2026-11-29",
       "quem": [
         {
@@ -430,6 +430,12 @@
           "faz": "Mantém equipes da Defesa Civil e da limpeza urbana nas ruas, desobstruindo vias e galerias e interditando imóveis em risco.",
           "url": "https://www.pjf.mg.gov.br/",
           "tipo": "governo"
+        },
+        {
+          "nome": "Prefeitura de Poços de Caldas",
+          "faz": "Distribui leite, cestas básicas, kits de higiene e roupas às famílias atingidas e limpa ruas, ribeirões e galerias com equipes da Defesa Civil municipal.",
+          "url": "https://pocosdecaldas.mg.gov.br/",
+          "tipo": "governo"
         }
       ],
       "como_ajudar": [
@@ -438,6 +444,11 @@
         "Não volte a imóveis interditados enquanto durar a chuva e doe só por canal oficial da prefeitura ou de entidade conhecida."
       ],
       "fontes": [
+        {
+          "titulo": "Prefeitura mobiliza mais de 400 pessoas e intensifica ações de assistência, recuperação e prevenção após fortes chuvas (Prefeitura de Poços de Caldas, 29/11/2026)",
+          "url": "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-mobiliza-mais-de-400-pessoas-e-intensifica-acoes-de-assistencia-recuperacao-e-prevencao-apos-fortes-chuvas/",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Matias Barbosa (MG) decreta situação de emergência e suspende aulas (Agência Brasil, 29/11/2026)",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas",
