@@ -524,8 +524,8 @@
         "RR"
       ],
       "fase": "resposta",
-      "situacao": "A estiagem atinge 169.733 famílias no Amazonas, segundo boletim da Defesa Civil estadual de 21/11. São 54 dos 62 municípios em emergência, com a entrada de Barcelos e São Gabriel da Cachoeira, e outros 8 em alerta, entre eles Manaus. Em 21/11, o rio Negro marcou 15,91 metros na capital. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba.",
-      "data": "2026-11-26",
+      "situacao": "A estiagem atinge 169.733 famílias no Amazonas, segundo boletim da Defesa Civil estadual de 21/11. São 54 dos 62 municípios em emergência, com a entrada de Barcelos e São Gabriel da Cachoeira, e outros 8 em alerta, entre eles Manaus. Em 21/11, o rio Negro marcou 15,91 metros na capital. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba. Em Roraima, a prefeitura de Pacaraima decretou situação de emergência por estiagem por 180 dias, publicada em 30/11. O igarapé Sargento Ávila, que fornece cerca de 60% da água da cidade, baixou muito, e a Caer mantém racionamento em nove bairros desde 16/11. Escolas e comunidades indígenas relatam falta de água.",
+      "data": "2026-11-30",
       "quem": [
         {
           "nome": "Defesa Civil do Amazonas",
@@ -557,6 +557,16 @@
         "Acompanhe os boletins da Defesa Civil do Amazonas para saber quais municípios estão em emergência."
       ],
       "fontes": [
+        {
+          "titulo": "Pacaraima decreta situação de emergência por 180 dias devido à estiagem (30/11/2026)",
+          "url": "https://roraima1.com.br/pacaraima-decreta-situacao-de-emergencia-por-180-dias-devido-a-estiagem/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Caer reduz captação e inicia racionamento de água em Pacaraima e São João da Baliza (16/11/2026)",
+          "url": "https://www.folhabv.com.br/cotidiano/caer-reduz-captacao-e-inicia-racionamento-de-agua-em-pacaraima-e-sao-joao-da-baliza/",
+          "tipo": "imprensa"
+        },
         {
           "titulo": "Reconhecida emergência em 117 cidades afetadas por desastres (26/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-117-cidades-afetadas-por-desastres",
