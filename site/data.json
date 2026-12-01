@@ -544,7 +544,7 @@
         "RR"
       ],
       "fase": "resposta",
-      "situacao": "A estiagem atinge 169.733 famílias no Amazonas, segundo boletim da Defesa Civil estadual de 21/11. São 54 dos 62 municípios em emergência, com a entrada de Barcelos e São Gabriel da Cachoeira, e outros 8 em alerta, entre eles Manaus. Em 21/11, o rio Negro marcou 15,91 metros na capital. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba. Em Roraima, a prefeitura de Pacaraima decretou situação de emergência por estiagem por 180 dias, publicada em 30/11. O igarapé Sargento Ávila, que fornece cerca de 60% da água da cidade, baixou muito, e a Caer mantém racionamento em nove bairros desde 16/11. Escolas e comunidades indígenas relatam falta de água.",
+      "situacao": "A estiagem atinge 170.233 famílias no Amazonas, segundo balanço da Defesa Civil estadual citado pela imprensa em 30/11. São 55 dos 62 municípios em emergência e outros 7 em alerta, entre eles Manaus. O rio Negro está parado em 15,89 metros na capital desde 24/11, mas a Defesa Civil diz que a estiagem continua crítica. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba. Em Roraima, a prefeitura de Pacaraima decretou situação de emergência por estiagem por 180 dias, publicada em 30/11. O igarapé Sargento Ávila, que fornece cerca de 60% da água da cidade, baixou muito, e a Caer mantém racionamento em nove bairros desde 16/11. Escolas e comunidades indígenas relatam falta de água.",
       "data": "2026-11-30",
       "quem": [
         {
@@ -577,6 +577,11 @@
         "Acompanhe os boletins da Defesa Civil do Amazonas para saber quais municípios estão em emergência."
       ],
       "fontes": [
+        {
+          "titulo": "Rio Negro interrompe sequência de baixas, mas 55 cidades seguem em emergência no Amazonas (30/11/2026)",
+          "url": "https://ochefaodanoticia.com.br/amazonas/rio-negro-interrompe-sequencia-de-baixas-mas-55-cidades-seguem-em-emergencia-no-amazonas/",
+          "tipo": "imprensa"
+        },
         {
           "titulo": "Pacaraima decreta situação de emergência por 180 dias devido à estiagem (30/11/2026)",
           "url": "https://roraima1.com.br/pacaraima-decreta-situacao-de-emergencia-por-180-dias-devido-a-estiagem/",
