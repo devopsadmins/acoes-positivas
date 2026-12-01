@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -420,7 +420,7 @@
         "MG"
       ],
       "fase": "resposta",
-      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva. No Sul de Minas, Poços de Caldas recebeu cerca de 120 mm de chuva em menos de duas horas na noite de 28/11. Segundo a Defesa Civil municipal, são 25.051 pessoas afetadas, 22 desalojadas e 50 casas danificadas, além de cinco escolas públicas. Não houve feridos. A prefeitura decretou situação de emergência por 180 dias em 29/11 e mobilizou mais de 400 servidores e voluntários. Em 30/11, a Defesa Civil Nacional reconheceu a emergência em Carangola, por chuvas fortes, e em Pintópolis, por vendaval.",
+      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva. No Sul de Minas, Poços de Caldas recebeu cerca de 120 mm de chuva em menos de duas horas na noite de 28/11. Segundo a Defesa Civil municipal, são 25.051 pessoas afetadas, 22 desalojadas e 50 casas danificadas, além de cinco escolas públicas. Não houve feridos. A prefeitura decretou situação de emergência por 180 dias em 29/11 e mobilizou mais de 400 servidores e voluntários. Em 30/11, a Defesa Civil Nacional reconheceu a emergência em Carangola, por chuvas fortes, e em Pintópolis, por vendaval. Em 30/11, a Defesa Civil emitiu alerta severo de risco muito alto de deslizamentos para Poços de Caldas e outros 17 municípios mineiros, válido até as 11h de 1º/12. A orientação é que quem vive em área de risco redobre a atenção.",
       "data": "2026-11-30",
       "quem": [
         {
@@ -472,6 +472,11 @@
         {
           "titulo": "Reconhecida emergência em 21 cidades afetadas por desastres (MIDR, 30/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-21-cidades-afetadas-por-desastres-4",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Defesa Civil emite alerta de risco muito alto de deslizamentos para Poços (Prefeitura de Poços de Caldas, 30/11/2026)",
+          "url": "https://pocosdecaldas.mg.gov.br/noticias/defesa-civil-emite-alerta-de-risco-muito-alto-de-deslizamentos-para-pocos/",
           "tipo": "oficial"
         }
       ]
