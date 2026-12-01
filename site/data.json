@@ -420,8 +420,8 @@
         "MG"
       ],
       "fase": "resposta",
-      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva. No Sul de Minas, Poços de Caldas recebeu cerca de 120 mm de chuva em menos de duas horas na noite de 28/11. Segundo a Defesa Civil municipal, são 25.051 pessoas afetadas, 22 desalojadas e 50 casas danificadas, além de cinco escolas públicas. Não houve feridos. A prefeitura decretou situação de emergência por 180 dias em 29/11 e mobilizou mais de 400 servidores e voluntários. Em 30/11, a Defesa Civil Nacional reconheceu a emergência em Carangola, por chuvas fortes, e em Pintópolis, por vendaval. Em 30/11, a Defesa Civil emitiu alerta severo de risco muito alto de deslizamentos para Poços de Caldas e outros 17 municípios mineiros, válido até as 11h de 1º/12. A orientação é que quem vive em área de risco redobre a atenção.",
-      "data": "2026-11-30",
+      "situacao": "Na madrugada de 29/11, um temporal de cerca de 100 mm fez subir o rio Paraibuna e o córrego São Fidélis e inundou áreas ribeirinhas de Matias Barbosa, na Zona da Mata. A prefeitura decretou situação de emergência por 180 dias, criou um gabinete de crise liderado pela Defesa Civil municipal e suspendeu as aulas da rede municipal em 30/11. Em Juiz de Fora, a 20 km, a cidade entrou em alerta máximo para deslizamentos. Até o início da tarde de 29/11, a Defesa Civil contava 186 ocorrências, sem vítimas nem desabrigados. Uma casa desabou e a família foi socorrida pelos bombeiros. Com 450 mm, este é o novembro mais chuvoso da história de Juiz de Fora, e a previsão é de mais chuva. No Sul de Minas, Poços de Caldas recebeu cerca de 120 mm de chuva em menos de duas horas na noite de 28/11. Segundo a Defesa Civil municipal, são 25.051 pessoas afetadas, 22 desalojadas e 50 casas danificadas, além de cinco escolas públicas. Não houve feridos. A prefeitura decretou situação de emergência por 180 dias em 29/11 e mobilizou mais de 400 servidores e voluntários. Em 30/11, a Defesa Civil Nacional reconheceu a emergência em Carangola, por chuvas fortes, e em Pintópolis, por vendaval. Em 30/11, a Defesa Civil emitiu alerta severo de risco muito alto de deslizamentos para Poços de Caldas e outros 17 municípios mineiros, válido até as 11h de 1º/12. A orientação é que quem vive em área de risco redobre a atenção. Segundo balanço da Defesa Civil estadual de 1º/12, Minas soma 52 municípios com decreto de situação de emergência por chuvas. Desde o início do período chuvoso, foram 129 eventos em 110 municípios, com três mortes, 197 desabrigados, cerca de 2,7 mil desalojados e cerca de 11 mil pessoas afetadas.",
+      "data": "2026-12-01",
       "quem": [
         {
           "nome": "Defesa Civil de Minas Gerais",
@@ -455,6 +455,16 @@
       ],
       "fontes": [
         {
+          "titulo": "Chuvas em MG deixam três mortos e levam 52 cidades a decretar emergência (01/12/2026)",
+          "url": "https://www.metropoles.com/minas-gerais/chuvas-em-mg-deixam-tres-mortos-e-levam-52-cidades-a-decretar-emergencia",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Minas Gerais tem 52 cidades em situação de emergência devido às chuvas (01/12/2026)",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/minas-gerais-tem-52-cidades-em-situacao-de-emergencia-devido-as-chuvas/",
+          "tipo": "imprensa"
+        },
+        {
           "titulo": "Prefeitura mobiliza mais de 400 pessoas e intensifica ações de assistência, recuperação e prevenção após fortes chuvas (Prefeitura de Poços de Caldas, 29/11/2026)",
           "url": "https://pocosdecaldas.mg.gov.br/noticias/prefeitura-mobiliza-mais-de-400-pessoas-e-intensifica-acoes-de-assistencia-recuperacao-e-prevencao-apos-fortes-chuvas/",
           "tipo": "oficial"
@@ -477,6 +487,48 @@
         {
           "titulo": "Defesa Civil emite alerta de risco muito alto de deslizamentos para Poços (Prefeitura de Poços de Caldas, 30/11/2026)",
           "url": "https://pocosdecaldas.mg.gov.br/noticias/defesa-civil-emite-alerta-de-risco-muito-alto-de-deslizamentos-para-pocos/",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "sp-chuvas",
+      "nome": "Chuvas em São Paulo",
+      "tipo": "enchente",
+      "ufs": [
+        "SP"
+      ],
+      "fase": "resposta",
+      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua.",
+      "data": "2026-12-01",
+      "quem": [
+        {
+          "nome": "Defesa Civil do Estado de São Paulo",
+          "faz": "Coordena a Operação El Niño, emite alertas e manda equipes aos municípios atingidos.",
+          "url": "https://www.defesacivil.sp.gov.br/",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Fundo Social de São Paulo",
+          "faz": "Envia cestas básicas, colchões, cobertores e kits de limpeza e higiene às cidades atingidas.",
+          "url": "https://www.fundosocial.sp.gov.br/",
+          "tipo": "governo"
+        }
+      ],
+      "como_ajudar": [
+        "Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).",
+        "Cadastre o CEP para receber alertas da Defesa Civil por SMS: mande o CEP para 40199.",
+        "Doe só por canal oficial do estado, da prefeitura ou de entidade conhecida, e desconfie de vaquinhas sem origem clara."
+      ],
+      "fontes": [
+        {
+          "titulo": "Defesa Civil mobiliza equipes para apoiar municípios afetados pelas chuvas em São Paulo (01/12/2026)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mobiliza-equipes-para-apoiar-municipios-afetados-pelas-chuvas-em-sao-paulo/",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Fundo Social de SP e Defesa Civil enviam ajuda humanitária a Tambaú e outros cinco municípios (30/11/2026)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/fundo-social-de-sp-e-defesa-civil-enviam-ajuda-humanitaria-a-tambau-e-outros-cinco-municipios-atingidos-por-fortes-chuvas/",
           "tipo": "oficial"
         }
       ]
