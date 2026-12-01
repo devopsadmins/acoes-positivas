@@ -777,8 +777,8 @@
         "SE"
       ],
       "fase": "resposta",
-      "situacao": "O governo de Sergipe decretou em 18/11 situação de emergência por estiagem em Aracaju, Barra dos Coqueiros, Nossa Senhora do Socorro e São Cristóvão, por 180 dias. O motivo é a queda da Barragem do Poxim, que abastece cerca de 30% de Aracaju. Segundo o boletim do governo de 18/11, ela está com 19,9% do volume útil, em alerta. A Defesa Civil estadual também dá apoio técnico a 17 municípios do interior, sobretudo no alto e médio sertão. Segundo a 8ª edição do Boletim do El Niño do governo, de 26/11, o Poxim caiu para 18,7% do volume útil e segue em alerta. O número de municípios com decreto de emergência por estiagem passou de 14 para 21. Os municípios em seca grave subiram de 4 para 15, e 75 cidades estão em alguma categoria de seca. Em 30/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Aracaju, Barra dos Coqueiros, Nossa Senhora do Socorro e São Cristóvão. Com isso, as prefeituras podem pedir recursos federais para ações de defesa civil.",
-      "data": "2026-11-30",
+      "situacao": "O governo de Sergipe decretou em 18/11 situação de emergência por estiagem em Aracaju, Barra dos Coqueiros, Nossa Senhora do Socorro e São Cristóvão, por 180 dias. O motivo é a queda da Barragem do Poxim, que abastece cerca de 30% de Aracaju. Segundo o boletim do governo de 18/11, ela está com 19,9% do volume útil, em alerta. A Defesa Civil estadual também dá apoio técnico a 17 municípios do interior, sobretudo no alto e médio sertão. Segundo a 8ª edição do Boletim do El Niño do governo, de 26/11, o Poxim caiu para 18,7% do volume útil e segue em alerta. O número de municípios com decreto de emergência por estiagem passou de 14 para 21. Os municípios em seca grave subiram de 4 para 15, e 75 cidades estão em alguma categoria de seca. Em 30/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Aracaju, Barra dos Coqueiros, Nossa Senhora do Socorro e São Cristóvão. Com isso, as prefeituras podem pedir recursos federais para ações de defesa civil. Segundo o boletim do governo de 1º/12, Arauá e Itabaianinha também decretaram emergência por estiagem, e Sergipe chega a 23 municípios com decreto. O Poxim está com 17,5% do volume útil, ainda em alerta, e não há previsão de chuva no sertão.",
+      "data": "2026-12-01",
       "quem": [
         {
           "nome": "Defesa Civil de Sergipe",
@@ -804,6 +804,11 @@
         "Guarde água só em recipiente limpo e tampado, para evitar a dengue."
       ],
       "fontes": [
+        {
+          "titulo": "Boletim do Governo de Sergipe sobre o El Niño: Arauá e Itabaianinha entram na lista e estado chega a 23 municípios em emergência (01/12/2026)",
+          "url": "https://www.se.gov.br/agencia/noticias/meio-ambiente/confira_o_boletim_informativo_do_governo_de_sergipe_com_indicadores_de_monitoramento_e_enfrentamento_aos_efeitos_do_el_ni_o_desta_terca_feira_1_",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Governo de Sergipe divulga 8ª edição do Boletim do El Niño com atualização do cenário de seca no estado (26/11/2026)",
           "url": "https://www.se.gov.br/agencia/noticias/governo/governo_de_sergipe_divulga_8_edicao_do_boletim_do_el_ni_o_com_atualizacao_do_cenario_de_seca_no_estado",
