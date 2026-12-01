@@ -632,12 +632,12 @@
         "PA"
       ],
       "fase": "resposta",
-      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida. Em 27/11, Santarém decretou emergência em saúde pública por causa da fumaça dos incêndios florestais, por 180 dias. Segundo a prefeitura, a cidade já soma 172 atendimentos ligados à fumaça em 2026, e a Ufopa classificou a qualidade do ar como muito ruim. Em 30/11, Igarapé-Miri e Portel também tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional.",
-      "data": "2026-11-30",
+      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida. Em 27/11, Santarém decretou emergência em saúde pública por causa da fumaça dos incêndios florestais, por 180 dias. Segundo a prefeitura, a cidade já soma 172 atendimentos ligados à fumaça em 2026, e a Ufopa classificou a qualidade do ar como muito ruim. Em 30/11, Igarapé-Miri e Portel também tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Segundo o MIDR, em 1º/12 o Pará soma 103 reconhecimentos federais vigentes por incêndios florestais e 41 por estiagem, em 107 municípios ao todo. Outros 11 pedidos por estiagem e dois por incêndios, de Baião e Cametá, estão em análise. Em 1º/12, uma comitiva de ministros foi a Santarém acompanhar o combate ao fogo.",
+      "data": "2026-12-01",
       "quem": [
         {
           "nome": "Defesa Civil Nacional (MIDR)",
-          "faz": "Reconheceu a emergência nos 61 municípios, o que permite pedir recursos federais pelo S2iD. Em 2026 já aprovou 34 planos de assistência humanitária no estado, somando R$ 24 milhões.",
+          "faz": "Reconheceu a emergência em 107 municípios, o que permite pedir recursos federais pelo S2iD. Já aprovou R$ 26,11 milhões para assistência humanitária no estado por causa dos incêndios.",
           "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
           "tipo": "governo"
         },
@@ -649,7 +649,7 @@
         },
         {
           "nome": "Ministério do Meio Ambiente e Mudança do Clima",
-          "faz": "Mobilizou mais de 600 profissionais, 85 veículos e seis helicópteros contra o fogo. Um KC-390 do Ministério da Defesa lançou água perto de Santarém.",
+          "faz": "Com o ICMBio e as forças de segurança, coordena pela Sala de Situação de Santarém mais de 600 profissionais e 17 aeronaves. As equipes já apagaram mais de 200 incêndios florestais no estado.",
           "url": "https://www.gov.br/mma/pt-br",
           "tipo": "governo"
         }
@@ -708,6 +708,11 @@
         {
           "titulo": "Reconhecida emergência em 21 cidades afetadas por desastres (MIDR, 30/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-21-cidades-afetadas-por-desastres-4",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Governo Federal vai a Santarém para fortalecer combate aos incêndios (MIDR, 01/12/2026)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/governo-federal-vai-a-santarem-para-fortalecer-combate-aos-incendios",
           "tipo": "oficial"
         }
       ]
