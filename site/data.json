@@ -499,8 +499,8 @@
         "SP"
       ],
       "fase": "resposta",
-      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua.",
-      "data": "2026-12-01",
+      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua. Segundo a Defesa Civil estadual, em 02/12, dois ocupantes de um carro arrastado pela enxurrada em Lins na noite de 30/11 foram encontrados mortos. Em Socorro, 180 pessoas ficaram desalojadas por alagamentos e receberam 200 cestas básicas e 200 kits de higiene e de limpeza. Em Estiva Gerbi, 16 pessoas saíram de casa. O alerta de chuva forte vale até domingo, 6/12, com risco maior de deslizamentos porque o solo está encharcado.",
+      "data": "2026-12-02",
       "quem": [
         {
           "nome": "Defesa Civil do Estado de São Paulo",
@@ -521,6 +521,11 @@
         "Doe só por canal oficial do estado, da prefeitura ou de entidade conhecida, e desconfie de vaquinhas sem origem clara."
       ],
       "fontes": [
+        {
+          "titulo": "Governo de SP envia ajuda humanitária e mantém equipes mobilizadas para atender municípios após chuvas no estado (02/12/2026)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-envia-ajuda-humanitaria-e-mantem-equipes-mobilizadas-para-atender-municipios-apos-chuvas-no-estado/",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Defesa Civil mobiliza equipes para apoiar municípios afetados pelas chuvas em São Paulo (01/12/2026)",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mobiliza-equipes-para-apoiar-municipios-afetados-pelas-chuvas-em-sao-paulo/",
@@ -896,7 +901,7 @@
         "MG"
       ],
       "fase": "prevencao",
-      "situacao": "O governo do Ceará declarou situação de emergência em 65 municípios por causa do El Niño, em decreto publicado em 13/11 e válido por 180 dias. A Funceme classifica o El Niño como muito forte e prevê cenário desfavorável para a quadra chuvosa de 2027. Em setembro, 47 açudes analisados no Nordeste tinham menos de 10% de água. A Embrapa lembra que a região entra neste episódio com mais água guardada do que em 2015/2016. Em 23/11, a Defesa Civil Nacional reconheceu emergência em mais seis cidades da Bahia: cinco por estiagem, entre elas Vitória da Conquista e Ibotirama, e Itaberaba por seca. Em 24/11, mais dez cidades do Nordeste entraram na lista. Por estiagem: Delmiro Gouveia e Pariconha (AL), Irará, Nova Fátima e Nova Redenção (BA), Crateús (CE), Ibiara e Tacima (PB). Por seca: Ibicuitinga (CE) e Porto da Folha (SE). Em 25/11, o governo de Pernambuco publicou o Decreto nº 61.763, que põe 33 municípios em situação de emergência por estiagem por 180 dias, entre eles Caruaru, Gravatá, Bezerros, Limoeiro, Surubim e Salgueiro. O decreto cita a queda dos reservatórios e o calor do El Niño. Com os novos decretos, Pernambuco soma 108 municípios em emergência por estiagem, 58% das 184 cidades do estado. Em 24/11, a Apac registrou 30 reservatórios do Agreste e do Sertão em colapso, abaixo de 10% da capacidade, e seis com volume zerado. Em 26/11, a Defesa Civil Nacional reconheceu emergência por seca em 96 municípios de Minas Gerais, a maioria no Norte de Minas e no Vale do Jequitinhonha, entre eles Janaúba, Januária, Teófilo Otoni, Pirapora e Araçuaí. Em 27/11, o reconhecimento federal por estiagem chegou a mais nove cidades da Paraíba, entre elas Maturéia e São João do Rio do Peixe, cinco da Bahia, Lagoa da Canoa (AL) e Bequimão (MA). Quiterianópolis, no Ceará, foi reconhecida por seca. Em 30/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais seis cidades da Paraíba, entre elas Barra de Santa Rosa e Lagoa Seca, e em Entre Rios (BA). Passa e Fica (RN) foi reconhecida por seca.",
+      "situacao": "O governo do Ceará declarou situação de emergência em 65 municípios por causa do El Niño, em decreto publicado em 13/11 e válido por 180 dias. A Funceme classifica o El Niño como muito forte e prevê cenário desfavorável para a quadra chuvosa de 2027. Em setembro, 47 açudes analisados no Nordeste tinham menos de 10% de água. A Embrapa lembra que a região entra neste episódio com mais água guardada do que em 2015/2016. Em 23/11, a Defesa Civil Nacional reconheceu emergência em mais seis cidades da Bahia: cinco por estiagem, entre elas Vitória da Conquista e Ibotirama, e Itaberaba por seca. Em 24/11, mais dez cidades do Nordeste entraram na lista. Por estiagem: Delmiro Gouveia e Pariconha (AL), Irará, Nova Fátima e Nova Redenção (BA), Crateús (CE), Ibiara e Tacima (PB). Por seca: Ibicuitinga (CE) e Porto da Folha (SE). Em 25/11, o governo de Pernambuco publicou o Decreto nº 61.763, que põe 33 municípios em situação de emergência por estiagem por 180 dias, entre eles Caruaru, Gravatá, Bezerros, Limoeiro, Surubim e Salgueiro. O decreto cita a queda dos reservatórios e o calor do El Niño. Com os novos decretos, Pernambuco soma 108 municípios em emergência por estiagem, 58% das 184 cidades do estado. Em 24/11, a Apac registrou 30 reservatórios do Agreste e do Sertão em colapso, abaixo de 10% da capacidade, e seis com volume zerado. Em 26/11, a Defesa Civil Nacional reconheceu emergência por seca em 96 municípios de Minas Gerais, a maioria no Norte de Minas e no Vale do Jequitinhonha, entre eles Janaúba, Januária, Teófilo Otoni, Pirapora e Araçuaí. Em 27/11, o reconhecimento federal por estiagem chegou a mais nove cidades da Paraíba, entre elas Maturéia e São João do Rio do Peixe, cinco da Bahia, Lagoa da Canoa (AL) e Bequimão (MA). Quiterianópolis, no Ceará, foi reconhecida por seca. Em 30/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais seis cidades da Paraíba, entre elas Barra de Santa Rosa e Lagoa Seca, e em Entre Rios (BA). Passa e Fica (RN) foi reconhecida por seca. Em 27/11, o governo de Minas lançou uma operação de caminhões-pipa para o Norte, o Noroeste e o Vale do Jequitinhonha. São R$ 5,3 milhões e cerca de 44 caminhões, para levar água a cerca de 38,6 mil pessoas em 22 municípios.",
       "data": "2026-11-30",
       "quem": [
         {
@@ -928,6 +933,12 @@
           "faz": "Pesquisa e orienta produtores sobre manejo de água e culturas resistentes à seca.",
           "url": "https://www.embrapa.br/semiarido",
           "tipo": "ciencia"
+        },
+        {
+          "nome": "Defesa Civil de Minas Gerais (Cedec)",
+          "faz": "Contrata caminhões-pipa para levar água potável a 22 municípios do Norte, do Noroeste e do Vale do Jequitinhonha.",
+          "url": "https://www.mg.gov.br/defesacivil/noticias/governo-de-minas-lanca-programa-de-distribuicao-emergencial-de-agua-potavel-no-norte-do-estado",
+          "tipo": "governo"
         }
       ],
       "como_ajudar": [
@@ -935,6 +946,11 @@
         "Quem produz no Semiárido: procure a assistência técnica da Embrapa ou da extensão rural do estado antes do plantio."
       ],
       "fontes": [
+        {
+          "titulo": "Governo de Minas lança programa de distribuição emergencial de água potável no Norte do estado (27/11/2026)",
+          "url": "https://www.mg.gov.br/defesacivil/noticias/governo-de-minas-lanca-programa-de-distribuicao-emergencial-de-agua-potavel-no-norte-do-estado",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Reconhecida emergência em 96 cidades mineiras afetadas pela seca (26/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-96-cidades-mineiras-afetadas-pela-seca",
