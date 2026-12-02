@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -765,6 +765,54 @@
         {
           "titulo": "Governo Federal vai a Santarém para fortalecer combate aos incêndios (MIDR, 01/12/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/governo-federal-vai-a-santarem-para-fortalecer-combate-aos-incendios",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "ap-incendios",
+      "nome": "Incêndios florestais e estiagem no Amapá",
+      "tipo": "seca",
+      "ufs": [
+        "AP"
+      ],
+      "fase": "resposta",
+      "situacao": "Em 16/10, o governo do Amapá decretou situação de emergência em todo o estado por 180 dias, por causa da estiagem ligada ao El Niño. Segundo a Defesa Civil estadual, cerca de 91 mil pessoas são afetadas, com prejuízos ao acesso à água, à comida e ao transporte pelos rios. Esse número é uma estimativa feita por projeção da população. Segundo a Folha de 02/12, os 16 municípios do estado estão em emergência por queimadas e estiagem, e houve 1.951 focos de incêndio só em novembro. O Ministério da Integração informou à Folha que, até 26/11, aprovou 18 planos de resposta que somam R$ 19,12 milhões. Em Calçoene, o fogo destruiu a principal ponte de acesso ao distrito de Lourenço em 26/11, e a comunidade ficou isolada. Laranjal do Jari, Vitória do Jari e Oiapoque concentram o combate.",
+      "data": "2026-12-02",
+      "quem": [
+        {
+          "nome": "Corpo de Bombeiros e Defesa Civil do Amapá",
+          "faz": "Fazem o combate direto aos incêndios, com mais de mil bombeiros escalados, e coordenam a assistência humanitária e o abastecimento de água.",
+          "url": "https://agenciaamapa.com.br/",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Defesa Civil Nacional (MIDR)",
+          "faz": "Reconheceu a emergência no estado e aprovou 18 planos de resposta, que somam R$ 19,12 milhões até 26/11.",
+          "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Ibama (Prevfogo)",
+          "faz": "Coordena desde 6/11 uma operação de combate aos incêndios florestais em Oiapoque e enviou equipes ao estado.",
+          "url": "https://www.gov.br/ibama/pt-br",
+          "tipo": "governo"
+        }
+      ],
+      "como_ajudar": [
+        "Não use fogo para limpar terreno ou queimar lixo durante a estiagem.",
+        "Ao ver um foco de incêndio, ligue 193 para o Corpo de Bombeiros.",
+        "Acompanhe os avisos da Defesa Civil e os canais oficiais do governo do Amapá."
+      ],
+      "fontes": [
+        {
+          "titulo": "Incêndio e estiagem põem todas as cidades do Amapá em situação de emergência (Folha, 02/12/2026)",
+          "url": "https://www1.folha.uol.com.br/ambiente/2026/12/incendio-e-estiagem-poem-todas-as-cidades-do-amapa-em-situacao-de-emergencia.shtml",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Governador Clécio decreta emergência em todo o Amapá devido à estiagem e efeitos do El Niño (Agência Amapá, 17/10/2026)",
+          "url": "https://agenciaamapa.com.br/noticia/37312/governador-clecio-decreta-emergencia-em-todo-o-amapa-devido-a-estiagem-e-efeitos-do-el-nio-e-reforca-acoes-contra-focos-de-calor",
           "tipo": "oficial"
         }
       ]
