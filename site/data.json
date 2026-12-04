@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -317,8 +317,8 @@
         "MS"
       ],
       "fase": "resposta",
-      "situacao": "Entre 19 e 21/11, chuvas de cerca de 230 mm alagaram bairros de Porto Murtinho, no Pantanal. Em 23/11, a correnteza rompeu um trecho da BR-267, único acesso por estrada, e a cidade ficou isolada. Cerca de 60 pessoas foram atingidas e seis famílias foram para o ginásio municipal. Não houve mortes. Em 24/11, o governo estadual reconheceu a emergência no município por 180 dias. Ponta Porã também decretou emergência por 180 dias após o temporal. Segundo o governo de MS, o centro de coordenação estadual acompanha 19 municípios prioritários, com alagamentos, enxurradas e estradas danificadas. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Porto Murtinho.",
-      "data": "2026-11-26",
+      "situacao": "Entre 19 e 21/11, chuvas de cerca de 230 mm alagaram bairros de Porto Murtinho, no Pantanal. Em 23/11, a correnteza rompeu um trecho da BR-267, único acesso por estrada, e a cidade ficou isolada. Cerca de 60 pessoas foram atingidas e seis famílias foram para o ginásio municipal. Não houve mortes. Em 24/11, o governo estadual reconheceu a emergência no município por 180 dias. Ponta Porã também decretou emergência por 180 dias após o temporal. Segundo o governo de MS, o centro de coordenação estadual acompanha 19 municípios prioritários, com alagamentos, enxurradas e estradas danificadas. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Porto Murtinho. Em 30/11, a imprensa contava 18 municípios de MS em situação de emergência ou calamidade por causa dos temporais de novembro, entre eles Ponta Porã, Porto Murtinho, Coronel Sapucaia, Naviraí, Amambai e Antônio João, que decretou calamidade. Em Porto Murtinho, a chuva passou de 400 mm entre 18 e 23/11. Ainda não há um total oficial de pessoas afetadas no estado.",
+      "data": "2026-11-30",
       "quem": [
         {
           "nome": "Defesa Civil de Mato Grosso do Sul",
@@ -339,6 +339,16 @@
         "Doe só por canal oficial do estado, da prefeitura ou de entidade conhecida, e desconfie de vaquinhas sem origem clara."
       ],
       "fontes": [
+        {
+          "titulo": "Temporais de novembro levam 18 cidades de MS à situação de emergência (30/11/2026)",
+          "url": "https://midiamax.com.br/cotidiano/2026/temporais-novembro-levam-18-cidades-mato-grosso-sul-situacao-emergencia/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "MS chega a 18 municípios em situação de emergência ou calamidade após temporais (30/11/2026)",
+          "url": "https://acritica.net/cidades/chuvas-ms-18-municipios-emergencia-calamidade/",
+          "tipo": "imprensa"
+        },
         {
           "titulo": "Reconhecida emergência em 117 cidades afetadas por desastres (26/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-117-cidades-afetadas-por-desastres",
@@ -1089,8 +1099,8 @@
       "tipo": "prevencao",
       "ufs": [],
       "fase": "prevencao",
-      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país.",
-      "data": "2026-10-29",
+      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país. Em 02/12, o Senado aprovou a MP 1.384/2026, que abre crédito de R$ 925 milhões para abastecimento e segurança alimentar contra os impactos do El Niño em 2026 e 2027. São R$ 849,8 milhões para a Conab comprar arroz e milho e manter estoques públicos, com atenção aos pequenos criadores do Semiárido, e R$ 75,2 milhões para distribuição emergencial de alimentos e para o PAA. A medida segue para promulgação.",
+      "data": "2026-12-02",
       "quem": [
         {
           "nome": "Painel El Niño",
@@ -1109,6 +1119,12 @@
           "faz": "Plano de preparação para os recursos hídricos no ciclo 2026/2027, com salas de situação regionais.",
           "url": "https://www.gov.br/ana/pt-br/assuntos/monitoramento-e-eventos-criticos/eventos-criticos/outros/26-09_plano_preparacao_el_nino_versao-1.pdf",
           "tipo": "governo"
+        },
+        {
+          "nome": "Conab",
+          "faz": "Vai usar R$ 849,8 milhões do crédito do El Niño para comprar arroz e milho e manter estoques públicos.",
+          "url": "https://www.gov.br/conab/pt-br",
+          "tipo": "governo"
         }
       ],
       "como_ajudar": [
@@ -1116,6 +1132,11 @@
         "Pergunte na sua prefeitura se o plano de contingência foi revisado este ano e onde ficam os abrigos."
       ],
       "fontes": [
+        {
+          "titulo": "Senado aprova crédito de R$ 925 milhões para enfrentar impactos do El Niño (02/12/2026)",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/senado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Painel El Niño: boletim de outubro (29/10/2026)",
           "url": "https://portal.inmet.gov.br/noticias/painel-el-nino-boletim-de-outubro-e-divulgado",
