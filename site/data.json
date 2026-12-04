@@ -534,7 +534,7 @@
         "SP"
       ],
       "fase": "resposta",
-      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua. Segundo a Defesa Civil estadual, em 02/12, dois ocupantes de um carro arrastado pela enxurrada em Lins na noite de 30/11 foram encontrados mortos. Em Socorro, 180 pessoas ficaram desalojadas por alagamentos e receberam 200 cestas básicas e 200 kits de higiene e de limpeza. Em Estiva Gerbi, 16 pessoas saíram de casa. O alerta de chuva forte vale até domingo, 6/12, com risco maior de deslizamentos porque o solo está encharcado. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Guapiara.",
+      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua. Segundo a Defesa Civil estadual, em 02/12, dois ocupantes de um carro arrastado pela enxurrada em Lins na noite de 30/11 foram encontrados mortos. Em Socorro, 180 pessoas ficaram desalojadas por alagamentos e receberam 200 cestas básicas e 200 kits de higiene e de limpeza. Em Estiva Gerbi, 16 pessoas saíram de casa. O alerta de chuva forte vale até domingo, 6/12, com risco maior de deslizamentos porque o solo está encharcado. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Guapiara. Em Jaú, uma pessoa foi arrastada pela enxurrada em 1º/12 e morreu. Segundo a Agência Brasil, 15 pessoas morreram por causa das chuvas em São Paulo desde outubro.",
       "data": "2026-12-02",
       "quem": [
         {
@@ -557,6 +557,11 @@
       ],
       "fontes": [
         {
+          "titulo": "SP está em alerta para chuvas até domingo, com risco de deslizamentos (Agência Brasil, 02/12/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos",
+          "tipo": "oficial"
+        },
+        {
           "titulo": "Reconhecida emergência em 63 cidades afetadas por desastres (MIDR, 02/12/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-63-cidades-afetadas-por-desastres",
           "tipo": "oficial"
@@ -574,6 +579,43 @@
         {
           "titulo": "Fundo Social de SP e Defesa Civil enviam ajuda humanitária a Tambaú e outros cinco municípios (30/11/2026)",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/fundo-social-de-sp-e-defesa-civil-enviam-ajuda-humanitaria-a-tambau-e-outros-cinco-municipios-atingidos-por-fortes-chuvas/",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "rj-chuvas",
+      "nome": "Cheia do Paraibuna e chuvas no Rio de Janeiro",
+      "tipo": "enchente",
+      "ufs": [
+        "RJ"
+      ],
+      "fase": "resposta",
+      "situacao": "Desde 29/11, chuvas fortes fizeram transbordar os rios Paraibuna e Paraíba do Sul no interior fluminense. Comendador Levy Gasparian e Sapucaia são as cidades mais atingidas. Em Monserrat, a água destruiu parte da rodovia RJ-151. Segundo a Defesa Civil estadual, há 10 desabrigados, 251 desalojados e 1.556 pessoas afetadas no estado. Em Engenheiro Paulo de Frontin, os bombeiros retiraram de um rio um carro com uma mulher já sem vida. Em 02/12, o risco de inundação seguia muito alto em Levy Gasparian e Barra do Piraí e alto em outros 22 municípios ao longo do Paraíba do Sul. O Inmet mantém aviso de tempestade para todo o estado até sábado, 6/12.",
+      "data": "2026-12-02",
+      "quem": [
+        {
+          "nome": "Defesa Civil do Estado do Rio de Janeiro",
+          "faz": "Monitora rios e chuva 24 horas pelo Cemaden-RJ, envia alertas para celulares e trabalha com o DER na contenção das margens da RJ-151.",
+          "url": "https://www.defesacivil.rj.gov.br/",
+          "tipo": "governo"
+        },
+        {
+          "nome": "Corpo de Bombeiros Militar do RJ",
+          "faz": "Atende ocorrências ligadas às chuvas em 20 municípios, com resgates em áreas alagadas.",
+          "url": "https://www.cbmerj.rj.gov.br/",
+          "tipo": "governo"
+        }
+      ],
+      "como_ajudar": [
+        "Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).",
+        "Cadastre o CEP para receber alertas da Defesa Civil por SMS: mande o CEP para 40199.",
+        "Doe só por canal oficial da prefeitura, do estado ou de entidade conhecida, e desconfie de vaquinhas sem origem clara."
+      ],
+      "fontes": [
+        {
+          "titulo": "Levy Gasparian e Sapucaia são as mais afetadas por cheia do Paraibuna (Agência Brasil, 02/12/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/levy-gasparian-e-sapucaia-sao-mais-afetadas-por-cheia-do-paraibuna",
           "tipo": "oficial"
         }
       ]
@@ -667,6 +709,12 @@
           "tipo": "governo"
         },
         {
+          "nome": "Defesa Civil Nacional (MIDR)",
+          "faz": "Com os repasses federais, o estado e as prefeituras já contrataram 870 brigadistas temporários em 32 municípios amazonenses e compraram 1.110 kits de proteção individual, segundo o MIDR em 3/12.",
+          "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
+          "tipo": "governo"
+        },
+        {
           "nome": "Cemaden",
           "faz": "Instalou cerca de 30 pluviômetros novos no estado, somados aos 73 existentes, para planejar abastecimento e transporte fluvial.",
           "url": "https://www.gov.br/cemaden/pt-br",
@@ -687,6 +735,11 @@
         {
           "titulo": "Amazonas já tem 57 municípios com situação de emergência decretada (Agência Brasil, 03/12/2026)",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/amazonas-tem57-municipios-com-situacao-de-emergencia-decretada",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Recursos do MIDR viabilizam contratação de 2.038 brigadistas no Pará, Amazonas e Amapá (MIDR, 03/12/2026)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/recursos-do-midr-viabilizam-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa",
           "tipo": "oficial"
         },
         {
@@ -749,12 +802,12 @@
         "PA"
       ],
       "fase": "resposta",
-      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida. Em 27/11, Santarém decretou emergência em saúde pública por causa da fumaça dos incêndios florestais, por 180 dias. Segundo a prefeitura, a cidade já soma 172 atendimentos ligados à fumaça em 2026, e a Ufopa classificou a qualidade do ar como muito ruim. Em 30/11, Igarapé-Miri e Portel também tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Segundo o MIDR, em 1º/12 o Pará soma 103 reconhecimentos federais vigentes por incêndios florestais e 41 por estiagem, em 107 municípios ao todo. Outros 11 pedidos por estiagem e dois por incêndios, de Baião e Cametá, estão em análise. Em 1º/12, uma comitiva de ministros foi a Santarém acompanhar o combate ao fogo. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais seis cidades: Dom Eliseu, Limoeiro do Ajuru, Maracanã, Óbidos, Ourém e Senador José Porfírio.",
-      "data": "2026-12-02",
+      "situacao": "A Defesa Civil Nacional reconheceu em 15/11 a situação de emergência em 61 municípios do Pará atingidos por incêndios florestais. Em 18/11, mais cinco entraram na lista: Curuá e Terra Alta por estiagem, e Curralinho, Nova Timboteua e Santarém por incêndios. São 66 municípios com reconhecimento federal. Em 24/11, Bujaru, Ourém e São Sebastião da Boa Vista também tiveram a emergência por incêndios florestais reconhecida. Outros 50 municípios já estavam em emergência por queimadas e estiagem. De 1º de janeiro a 14 de novembro, o Inpe registrou 30.015 focos de queimada no estado, 142% a mais que no mesmo período de 2025. O governo estadual declarou emergência ambiental e climática em todo o Pará por 120 dias. Em 24/11, Altamira publicou decreto de emergência por estiagem em todo o município, por 180 dias. Segundo a prefeitura, choveu 31,6 mm entre agosto e outubro, contra 104 mm no mesmo período de 2025. O município teve 2.155 focos de calor de 1º de janeiro a 14 de novembro, quase o triplo de todo o ano de 2025. Em 26/11, Cametá e Tucuruí tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Em 27/11, Anapu, Bagre, Baião, Faro e Uruará também tiveram a emergência por estiagem reconhecida. Em 27/11, Santarém decretou emergência em saúde pública por causa da fumaça dos incêndios florestais, por 180 dias. Segundo a prefeitura, a cidade já soma 172 atendimentos ligados à fumaça em 2026, e a Ufopa classificou a qualidade do ar como muito ruim. Em 30/11, Igarapé-Miri e Portel também tiveram a emergência por estiagem reconhecida pela Defesa Civil Nacional. Segundo o MIDR, em 1º/12 o Pará soma 103 reconhecimentos federais vigentes por incêndios florestais e 41 por estiagem, em 107 municípios ao todo. Outros 11 pedidos por estiagem e dois por incêndios, de Baião e Cametá, estão em análise. Em 1º/12, uma comitiva de ministros foi a Santarém acompanhar o combate ao fogo. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais seis cidades: Dom Eliseu, Limoeiro do Ajuru, Maracanã, Óbidos, Ourém e Senador José Porfírio. O Pará teve 14.582 focos de fogo em novembro, o maior número do país. Em 4/12, a pedido do Ministério Público Federal, a Justiça mandou a Polícia Federal investigar a origem criminosa dos incêndios e obrigou o governo do estado a divulgar todo dia a qualidade do ar em 28 municípios. Uma audiência com União, estado, municípios e órgãos ambientais está marcada para 9/12.",
+      "data": "2026-12-04",
       "quem": [
         {
           "nome": "Defesa Civil Nacional (MIDR)",
-          "faz": "Reconheceu a emergência em mais de 100 municípios, o que permite pedir recursos federais pelo S2iD. Segundo balanço de 1º/12, já aprovou 53 planos de trabalho que somam R$ 29,9 milhões para o combate aos incêndios no estado, com logística, aeronaves, combustível e equipamentos para brigadistas.",
+          "faz": "Reconheceu a emergência em mais de 100 municípios, o que permite pedir recursos federais pelo S2iD. Segundo balanço de 1º/12, já aprovou 53 planos de trabalho que somam R$ 29,9 milhões para o combate aos incêndios no estado, com logística, aeronaves, combustível e equipamentos para brigadistas. Segundo o MIDR, em 3/12, os repasses federais já pagaram 1.048 brigadistas temporários em 37 municípios paraenses e 1.105 kits de proteção individual.",
           "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
           "tipo": "governo"
         },
@@ -766,7 +819,7 @@
         },
         {
           "nome": "Ministério do Meio Ambiente e Mudança do Clima",
-          "faz": "Com o ICMBio e as forças de segurança, coordena pela Sala de Situação de Santarém mais de 600 profissionais e 17 aeronaves. As equipes já apagaram mais de 200 incêndios florestais no estado.",
+          "faz": "Com o ICMBio e as forças de segurança, coordena pela Sala de Situação de Santarém mais de 600 profissionais e 17 aeronaves. As equipes já apagaram mais de 200 incêndios florestais no estado. Em 4/12, o ICMBio e o Ibama anunciaram equipes de fiscalização 24 horas por dia no oeste do Pará, por tempo indeterminado.",
           "url": "https://www.gov.br/mma/pt-br",
           "tipo": "governo"
         }
@@ -777,6 +830,16 @@
         "Acompanhe os avisos da Defesa Civil e os canais oficiais do governo do Pará."
       ],
       "fontes": [
+        {
+          "titulo": "Justiça determina que PF investigue incêndios criminosos no Pará (Agência Brasil, 04/12/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-pf-investigue-incendios-criminosos-no-para",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Recursos do MIDR viabilizam contratação de 2.038 brigadistas no Pará, Amazonas e Amapá (MIDR, 03/12/2026)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/recursos-do-midr-viabilizam-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Reconhecida emergência em 117 cidades afetadas por desastres (26/11/2026)",
           "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-em-117-cidades-afetadas-por-desastres",
@@ -852,8 +915,8 @@
         "AP"
       ],
       "fase": "resposta",
-      "situacao": "Em 16/10, o governo do Amapá decretou situação de emergência em todo o estado por 180 dias, por causa da estiagem ligada ao El Niño. Segundo a Defesa Civil estadual, cerca de 91 mil pessoas são afetadas, com prejuízos ao acesso à água, à comida e ao transporte pelos rios. Esse número é uma estimativa feita por projeção da população. Segundo a Folha de 02/12, os 16 municípios do estado estão em emergência por queimadas e estiagem, e houve 1.951 focos de incêndio só em novembro. O Ministério da Integração informou à Folha que, até 26/11, aprovou 18 planos de resposta que somam R$ 19,12 milhões. Em Calçoene, o fogo destruiu a principal ponte de acesso ao distrito de Lourenço em 26/11, e a comunidade ficou isolada. Laranjal do Jari, Vitória do Jari e Oiapoque concentram o combate.",
-      "data": "2026-12-02",
+      "situacao": "Em 16/10, o governo do Amapá decretou situação de emergência em todo o estado por 180 dias, por causa da estiagem ligada ao El Niño. Segundo a Defesa Civil estadual, cerca de 91 mil pessoas são afetadas, com prejuízos ao acesso à água, à comida e ao transporte pelos rios. Esse número é uma estimativa feita por projeção da população. Segundo a Folha de 02/12, os 16 municípios do estado estão em emergência por queimadas e estiagem, e houve 1.951 focos de incêndio só em novembro. O Ministério da Integração informou à Folha que, até 26/11, aprovou 18 planos de resposta que somam R$ 19,12 milhões. Em Calçoene, o fogo destruiu a principal ponte de acesso ao distrito de Lourenço em 26/11, e a comunidade ficou isolada. Laranjal do Jari, Vitória do Jari e Oiapoque concentram o combate. Em 3/12, um helicóptero do Ibama chegou a Laranjal do Jari, e dois aviões de combate ao fogo eram esperados para 4/12. O MIDR pediu à Polícia Federal que investigue a origem criminosa das queimadas no sul do estado.",
+      "data": "2026-12-03",
       "quem": [
         {
           "nome": "Corpo de Bombeiros e Defesa Civil do Amapá",
@@ -863,13 +926,13 @@
         },
         {
           "nome": "Defesa Civil Nacional (MIDR)",
-          "faz": "Reconheceu a emergência no estado e aprovou 18 planos de resposta, que somam R$ 19,12 milhões até 26/11.",
+          "faz": "Reconheceu a emergência no estado e aprovou 18 planos de resposta, que somam R$ 19,12 milhões até 26/11. Os repasses federais pagam 120 brigadistas temporários, 30 em cada um destes municípios: Laranjal do Jari, Mazagão, Oiapoque e Vitória do Jari.",
           "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
           "tipo": "governo"
         },
         {
           "nome": "Ibama (Prevfogo)",
-          "faz": "Coordena desde 6/11 uma operação de combate aos incêndios florestais em Oiapoque e enviou equipes ao estado.",
+          "faz": "Coordena desde 6/11 uma operação de combate aos incêndios florestais em Oiapoque e enviou equipes ao estado. A pedido do MIDR, mandou um helicóptero e dois aviões Air Tractor para combater o fogo em Laranjal do Jari e cidades vizinhas. O helicóptero chegou em 3/12.",
           "url": "https://www.gov.br/ibama/pt-br",
           "tipo": "governo"
         }
@@ -880,6 +943,16 @@
         "Acompanhe os avisos da Defesa Civil e os canais oficiais do governo do Amapá."
       ],
       "fontes": [
+        {
+          "titulo": "Articulação do MIDR garante reforço aéreo do Ibama para combate a incêndios em Laranjal do Jari (MIDR, 03/12/2026)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/articulacao-do-midr-garante-reforco-aereo-do-ibama-para-combate-a-incendios-em-laranjal-do-jari-ap",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Recursos do MIDR viabilizam contratação de 2.038 brigadistas no Pará, Amazonas e Amapá (MIDR, 03/12/2026)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/recursos-do-midr-viabilizam-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Incêndio e estiagem põem todas as cidades do Amapá em situação de emergência (Folha, 02/12/2026)",
           "url": "https://www1.folha.uol.com.br/ambiente/2026/12/incendio-e-estiagem-poem-todas-as-cidades-do-amapa-em-situacao-de-emergencia.shtml",
@@ -1099,8 +1172,8 @@
       "tipo": "prevencao",
       "ufs": [],
       "fase": "prevencao",
-      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país. Em 02/12, o Senado aprovou a MP 1.384/2026, que abre crédito de R$ 925 milhões para abastecimento e segurança alimentar contra os impactos do El Niño em 2026 e 2027. São R$ 849,8 milhões para a Conab comprar arroz e milho e manter estoques públicos, com atenção aos pequenos criadores do Semiárido, e R$ 75,2 milhões para distribuição emergencial de alimentos e para o PAA. A medida segue para promulgação.",
-      "data": "2026-12-02",
+      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país. Em 02/12, o Senado aprovou a MP 1.384/2026, que abre crédito de R$ 925 milhões para abastecimento e segurança alimentar contra os impactos do El Niño em 2026 e 2027. São R$ 849,8 milhões para a Conab comprar arroz e milho e manter estoques públicos, com atenção aos pequenos criadores do Semiárido, e R$ 75,2 milhões para distribuição emergencial de alimentos e para o PAA. A medida segue para promulgação. Em 3/12, a Organização Meteorológica Mundial (OMM) disse que este é o El Niño mais intenso desde o início dos registros modernos, em 1950. O pico deve ocorrer entre dezembro e janeiro, e há quase 100% de chance de o fenômeno continuar até março de 2027. Segundo a OMM, o El Niño pode levar mais 49 milhões de pessoas à insegurança alimentar aguda no mundo até o fim de 2027, e agir antes é fundamental.",
+      "data": "2026-12-03",
       "quem": [
         {
           "nome": "Painel El Niño",
@@ -1132,6 +1205,11 @@
         "Pergunte na sua prefeitura se o plano de contingência foi revisado este ano e onde ficam os abrigos."
       ],
       "fontes": [
+        {
+          "titulo": "OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos (Agência Brasil, 03/12/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/omm-super-el-nino-segue-em-2027-e-prolonga-risco-de-eventos-extremos",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Senado aprova crédito de R$ 925 milhões para enfrentar impactos do El Niño (02/12/2026)",
           "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/senado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino",
