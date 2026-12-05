@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-05",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -384,8 +384,8 @@
         "ES"
       ],
       "fase": "resposta",
-      "situacao": "Em 24/11, o rio Muqui do Sul subiu mais de 4 metros e inundou bairros de Mimoso do Sul, no Sul do estado. Cerca de 500 pessoas tiveram que sair de casa, segundo a prefeitura, e moradores isolados foram resgatados. Três pacientes em tratamento foram levados de helicóptero porque as estradas ficaram bloqueadas. Sete municípios decretaram situação de emergência: Apiacá, Mimoso do Sul, Jaguaré, Guaçuí, Cachoeiro de Itapemirim, Nova Venécia e Santa Leopoldina. A Defesa Civil prevê mais chuva forte, com 70 a 100 mm na quinta-feira, 26/11. Em Alfredo Chaves, na região serrana, um temporal no domingo, 22/11, causou alagamentos e deslizamentos em São Bento de Urânia e localidades vizinhas. A prefeitura decretou emergência por 180 dias em 24/11. A estimativa preliminar da Defesa Civil municipal é de 1.176 pessoas afetadas. Segundo boletim da Defesa Civil estadual das 6h de 28/11, 102 pessoas seguem fora de casa em dez municípios: 92 desalojados e 10 desabrigados. Apiacá tem o maior número, com 35 pessoas. A previsão é de mais chuva a partir de 29/11 no Sul e no Caparaó. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Irupi e Mimoso do Sul.",
-      "data": "2026-12-02",
+      "situacao": "Em 24/11, o rio Muqui do Sul subiu mais de 4 metros e inundou bairros de Mimoso do Sul, no Sul do estado. Cerca de 500 pessoas tiveram que sair de casa, segundo a prefeitura, e moradores isolados foram resgatados. Três pacientes em tratamento foram levados de helicóptero porque as estradas ficaram bloqueadas. Sete municípios decretaram situação de emergência: Apiacá, Mimoso do Sul, Jaguaré, Guaçuí, Cachoeiro de Itapemirim, Nova Venécia e Santa Leopoldina. A Defesa Civil prevê mais chuva forte, com 70 a 100 mm na quinta-feira, 26/11. Em Alfredo Chaves, na região serrana, um temporal no domingo, 22/11, causou alagamentos e deslizamentos em São Bento de Urânia e localidades vizinhas. A prefeitura decretou emergência por 180 dias em 24/11. A estimativa preliminar da Defesa Civil municipal é de 1.176 pessoas afetadas. Segundo boletim da Defesa Civil estadual das 6h de 28/11, 102 pessoas seguem fora de casa em dez municípios: 92 desalojados e 10 desabrigados. Apiacá tem o maior número, com 35 pessoas. A previsão é de mais chuva a partir de 29/11 no Sul e no Caparaó. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Irupi e Mimoso do Sul. Na tarde de 3/12, uma chuva forte fez o rio Iconha transbordar e alagou a zona rural e o Centro de Iconha. O rio chegou a 4,78 metros e a prefeitura acionou o alarme de enchente.",
+      "data": "2026-12-03",
       "quem": [
         {
           "nome": "Defesa Civil do Espírito Santo",
@@ -438,6 +438,11 @@
         {
           "titulo": "Após temporais, ES ainda tem 102 pessoas fora de casa e previsão de mais chuva (Folha Vitória, 28/11/2026)",
           "url": "https://www.folhavitoria.com.br/tempo/apos-temporais-es-ainda-tem-102-pessoas-fora-de-casa-e-previsao-de-mais-chuva/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Chuva forte transborda rio, causa alagamentos e aciona alarme de enchente em Iconha (g1, 03/12/2026)",
+          "url": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/03/video-chuva-forte-transborda-rio-causa-alagamentos-e-aciona-alarme-de-enchente-em-iconha-no-sul-do-es.ghtml",
           "tipo": "imprensa"
         }
       ]
@@ -596,8 +601,8 @@
         "RJ"
       ],
       "fase": "resposta",
-      "situacao": "Desde 29/11, chuvas fortes fizeram transbordar os rios Paraibuna e Paraíba do Sul no interior fluminense. Comendador Levy Gasparian e Sapucaia são as cidades mais atingidas. Em Monserrat, a água destruiu parte da rodovia RJ-151. Segundo a Defesa Civil estadual, há 10 desabrigados, 251 desalojados e 1.556 pessoas afetadas no estado. Em Engenheiro Paulo de Frontin, os bombeiros retiraram de um rio um carro com uma mulher já sem vida. Em 02/12, o risco de inundação seguia muito alto em Levy Gasparian e Barra do Piraí e alto em outros 22 municípios ao longo do Paraíba do Sul. O Inmet mantém aviso de tempestade para todo o estado até sábado, 6/12.",
-      "data": "2026-12-02",
+      "situacao": "Desde 29/11, chuvas fortes fizeram transbordar os rios Paraibuna e Paraíba do Sul no interior fluminense. Comendador Levy Gasparian e Sapucaia são as cidades mais atingidas. Em Monserrat, a água destruiu parte da rodovia RJ-151. Segundo a Defesa Civil estadual, há 10 desabrigados, 251 desalojados e 1.556 pessoas afetadas no estado. Em Engenheiro Paulo de Frontin, os bombeiros retiraram de um rio um carro com uma mulher já sem vida. Em 02/12, o risco de inundação seguia muito alto em Levy Gasparian e Barra do Piraí e alto em outros 22 municípios ao longo do Paraíba do Sul. O Inmet mantém aviso de tempestade para todo o estado até sábado, 6/12. Em 4/12, Barra do Piraí decretou situação de emergência depois de 53 ocorrências em 23 bairros em quatro dias, sobretudo deslizamentos e inundações. Segundo a prefeitura, 15 pessoas tiveram que sair de casa no bairro Caixa d'Água.",
+      "data": "2026-12-04",
       "quem": [
         {
           "nome": "Defesa Civil do Estado do Rio de Janeiro",
@@ -622,6 +627,11 @@
           "titulo": "Levy Gasparian e Sapucaia são as mais afetadas por cheia do Paraibuna (Agência Brasil, 02/12/2026)",
           "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/levy-gasparian-e-sapucaia-sao-mais-afetadas-por-cheia-do-paraibuna",
           "tipo": "oficial"
+        },
+        {
+          "titulo": "Barra do Piraí decreta emergência após 53 ocorrências causadas pela chuva (g1, 05/12/2026)",
+          "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/05/barra-do-pirai-decreta-emergencia-apos-53-ocorrencias-causadas-pela-chuva.ghtml",
+          "tipo": "imprensa"
         }
       ]
     },
@@ -698,7 +708,7 @@
         "RR"
       ],
       "fase": "resposta",
-      "situacao": "A estiagem atinge 170.233 famílias no Amazonas, segundo balanço da Defesa Civil estadual citado pela imprensa em 30/11. São 55 dos 62 municípios em emergência e outros 7 em alerta, entre eles Manaus. O rio Negro está parado em 15,89 metros na capital desde 24/11, mas a Defesa Civil diz que a estiagem continua crítica. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba. Em Roraima, a prefeitura de Pacaraima decretou situação de emergência por estiagem por 180 dias, publicada em 30/11. O igarapé Sargento Ávila, que fornece cerca de 60% da água da cidade, baixou muito, e a Caer mantém racionamento em nove bairros desde 16/11. Escolas e comunidades indígenas relatam falta de água. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais nove cidades: Anamã, Apuí, Boa Vista do Ramos, Codajás, Itacoatiara, Japurá, Santa Isabel do Rio Negro, São Gabriel da Cachoeira e Tonantins. Segundo o MIDR, o Amazonas já teve 37 planos aprovados, que somam R$ 37,5 milhões, para o combate aos incêndios florestais. Segundo a Agência Brasil, em 3/12, o Amazonas chegou a 57 municípios com emergência por estiagem reconhecida pelo governo federal. A lista estadual ainda não inclui Barcelos e Urucará. As aulas da rede estadual voltaram em 2/12 em Manaus e no Médio Amazonas, mas seguem suspensas por causa da fumaça em Barreirinha, Maués, Parintins, Nhamudá e Boa Vista do Ramos.",
+      "situacao": "A estiagem atinge 170.233 famílias no Amazonas, segundo balanço da Defesa Civil estadual citado pela imprensa em 30/11. São 55 dos 62 municípios em emergência e outros 7 em alerta, entre eles Manaus. O rio Negro está parado em 15,89 metros na capital desde 24/11, mas a Defesa Civil diz que a estiagem continua crítica. De 1º de junho a 15 de novembro, os bombeiros combateram 25.075 focos de incêndio no estado. Comunidades ribeirinhas ficam isoladas quando os rios baixam. Roraima e Acre também tiveram agravamento da seca em agosto. Em 26/11, a Defesa Civil Nacional reconheceu a emergência por estiagem em Pauini e Urucurituba. Em Roraima, a prefeitura de Pacaraima decretou situação de emergência por estiagem por 180 dias, publicada em 30/11. O igarapé Sargento Ávila, que fornece cerca de 60% da água da cidade, baixou muito, e a Caer mantém racionamento em nove bairros desde 16/11. Escolas e comunidades indígenas relatam falta de água. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por estiagem em mais nove cidades: Anamã, Apuí, Boa Vista do Ramos, Codajás, Itacoatiara, Japurá, Santa Isabel do Rio Negro, São Gabriel da Cachoeira e Tonantins. Segundo o MIDR, o Amazonas já teve 37 planos aprovados, que somam R$ 37,5 milhões, para o combate aos incêndios florestais. Segundo a Agência Brasil, em 3/12, o Amazonas chegou a 57 municípios com emergência por estiagem reconhecida pelo governo federal. A lista estadual ainda não inclui Barcelos e Urucará. As aulas da rede estadual voltaram em 2/12 em Manaus e no Médio Amazonas, mas seguem suspensas por causa da fumaça em Barreirinha, Maués, Parintins, Nhamudá e Boa Vista do Ramos. Em 3/12, a ANA declarou situação crítica de escassez de água nos rios Purus, Acre, Iaco e Juruá, no Acre e no Amazonas, até 28/02/2027. Na bacia do Purus, a chuva de outubro e novembro foi só 44% da média, e o rio Acre tem os menores níveis da série para a época em Brasiléia, Xapuri e Rio Branco.",
       "data": "2026-12-03",
       "quem": [
         {
@@ -730,6 +740,12 @@
           "faz": "Pesquisa o Lago Tefé e sistemas de água movidos a energia solar para comunidades do Médio Solimões.",
           "url": "https://www.mamiraua.org.br/",
           "tipo": "ciencia"
+        },
+        {
+          "nome": "ANA – Agência Nacional de Águas",
+          "faz": "Declarou escassez crítica nos rios Purus, Acre, Iaco e Juruá até fevereiro de 2027, o que permite acionar planos de contingência e agilizar decretos de emergência por seca.",
+          "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027",
+          "tipo": "governo"
         }
       ],
       "como_ajudar": [
@@ -737,6 +753,11 @@
         "Acompanhe os boletins da Defesa Civil do Amazonas para saber quais municípios estão em emergência."
       ],
       "fontes": [
+        {
+          "titulo": "ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027 (ANA, 03/12/2026)",
+          "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027",
+          "tipo": "oficial"
+        },
         {
           "titulo": "Amazonas já tem 57 municípios com situação de emergência decretada (Agência Brasil, 03/12/2026)",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/amazonas-tem57-municipios-com-situacao-de-emergencia-decretada",
