@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-07",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -554,8 +554,8 @@
         "SP"
       ],
       "fase": "resposta",
-      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua. Segundo a Defesa Civil estadual, em 02/12, dois ocupantes de um carro arrastado pela enxurrada em Lins na noite de 30/11 foram encontrados mortos. Em Socorro, 180 pessoas ficaram desalojadas por alagamentos e receberam 200 cestas básicas e 200 kits de higiene e de limpeza. Em Estiva Gerbi, 16 pessoas saíram de casa. O alerta de chuva forte vale até domingo, 6/12, com risco maior de deslizamentos porque o solo está encharcado. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Guapiara. Em Jaú, uma pessoa foi arrastada pela enxurrada em 1º/12 e morreu. Segundo a Agência Brasil, 15 pessoas morreram por causa das chuvas em São Paulo desde outubro.",
-      "data": "2026-12-02",
+      "situacao": "As chuvas de 30/11 causaram alagamentos, enxurradas, transbordamento de rios e deslizamentos em mais de 20 cidades paulistas, entre elas Tambaú, Socorro, Jaú, Piracicaba, Guarulhos e Caraguatatuba, segundo a Defesa Civil do estado. Em Tambaú, o estado ajuda no fornecimento de água à população. Só em 30/11, a Defesa Civil emitiu 95 alertas, 41 deles por Cell Broadcast. Desde 27/11, o Fundo Social e a Defesa Civil enviaram ajuda humanitária a seis municípios: Tambaú, Rafard, Monte Mor, Mogi das Cruzes, Aparecida e São Luiz do Paraitinga. Foram 140 cestas básicas, 105 cobertores, 100 colchões, 499 kits de limpeza e 444 kits de higiene. A Zona de Convergência do Atlântico Sul mantém a chuva sobre o Sudeste, e o alerta continua. Segundo a Defesa Civil estadual, em 02/12, dois ocupantes de um carro arrastado pela enxurrada em Lins na noite de 30/11 foram encontrados mortos. Em Socorro, 180 pessoas ficaram desalojadas por alagamentos e receberam 200 cestas básicas e 200 kits de higiene e de limpeza. Em Estiva Gerbi, 16 pessoas saíram de casa. O alerta de chuva forte vale até domingo, 6/12, com risco maior de deslizamentos porque o solo está encharcado. Em 2/12, a Defesa Civil Nacional reconheceu a emergência por chuvas fortes em Guapiara. Em Jaú, uma pessoa foi arrastada pela enxurrada em 1º/12 e morreu. Segundo a Agência Brasil, 15 pessoas morreram por causa das chuvas em São Paulo desde outubro. Em 03/12, a Defesa Civil e o Fundo Social de SP enviaram ajuda humanitária a Guarulhos e Canas. Guarulhos recebeu 200 colchões, 150 kits de limpeza, 50 cestas básicas, 30 kits de higiene e roupas.",
+      "data": "2026-12-04",
       "quem": [
         {
           "nome": "Defesa Civil do Estado de São Paulo",
@@ -576,6 +576,11 @@
         "Doe só por canal oficial do estado, da prefeitura ou de entidade conhecida, e desconfie de vaquinhas sem origem clara."
       ],
       "fontes": [
+        {
+          "titulo": "Defesa Civil do Estado e Fundo Social mobilizam ajuda humanitária para Guarulhos e Canas após fortes chuvas (Agência SP, 04/12/2026)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-e-fundo-social-mobilizam-ajuda-humanitaria-para-guarulhos-e-canas-apos-fortes-chuvas/",
+          "tipo": "oficial"
+        },
         {
           "titulo": "SP está em alerta para chuvas até domingo, com risco de deslizamentos (Agência Brasil, 02/12/2026)",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos",
