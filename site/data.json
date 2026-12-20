@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "destaque": {
     "titulo": "Amazônia tem o menor desmatamento desde 1988",
     "texto": "A estimativa do PRODES 2026 aponta 3.335 km² desmatados na Amazônia entre agosto de 2025 e julho de 2026. É uma queda de 41,8% sobre o ciclo anterior e o menor valor da série do INPE. O Cerrado também teve o menor valor desde 2001.",
@@ -1839,7 +1839,7 @@
       "tipo": "prevencao",
       "ufs": [],
       "fase": "prevencao",
-      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país. Em 02/12, o Senado aprovou a MP 1.384/2026, que abre crédito de R$ 925 milhões para abastecimento e segurança alimentar contra os impactos do El Niño em 2026 e 2027. São R$ 849,8 milhões para a Conab comprar arroz e milho e manter estoques públicos, com atenção aos pequenos criadores do Semiárido, e R$ 75,2 milhões para distribuição emergencial de alimentos e para o PAA. A medida segue para promulgação. Em 3/12, a Organização Meteorológica Mundial (OMM) disse que este é o El Niño mais intenso desde o início dos registros modernos, em 1950. O pico deve ocorrer entre dezembro e janeiro, e há quase 100% de chance de o fenômeno continuar até março de 2027. Segundo a OMM, o El Niño pode levar mais 49 milhões de pessoas à insegurança alimentar aguda no mundo até o fim de 2027, e agir antes é fundamental.",
+      "situacao": "O El Niño 2026/2027 deve chegar à intensidade 'muito forte' a partir de novembro. A previsão de novembro a janeiro é de chuva acima da média no Sul e em partes do Sudeste, chuva abaixo da média em grande parte do Norte e calor acima do normal em quase todo o país. Em 02/12, o Senado aprovou a MP 1.384/2026, que abre crédito de R$ 925 milhões para abastecimento e segurança alimentar contra os impactos do El Niño em 2026 e 2027. São R$ 849,8 milhões para a Conab comprar arroz e milho e manter estoques públicos, com atenção aos pequenos criadores do Semiárido, e R$ 75,2 milhões para distribuição emergencial de alimentos e para o PAA. A medida segue para promulgação. Em 3/12, a Organização Meteorológica Mundial (OMM) disse que este é o El Niño mais intenso desde o início dos registros modernos, em 1950. O pico deve ocorrer entre dezembro e janeiro, e há quase 100% de chance de o fenômeno continuar até março de 2027. Segundo a OMM, o El Niño pode levar mais 49 milhões de pessoas à insegurança alimentar aguda no mundo até o fim de 2027, e agir antes é fundamental. Segundo o boletim de monitoramento de secas do Cemaden publicado em 03/12, 1.594 municípios, ou 28,6% do país, tinham alguma condição de seca entre outubro e novembro. São 43 em seca severa e 392 em seca moderada. A situação mais crítica é em Roraima e no norte do Amazonas, com áreas de seca excepcional, e na calha do rio Amazonas, de Autazes (AM) a Santarém (PA), com seca extrema. Alagoas e Sergipe concentram os municípios com seca severa mais longa.",
       "data": "2026-12-03",
       "quem": [
         {
@@ -1872,6 +1872,11 @@
         "Pergunte na sua prefeitura se o plano de contingência foi revisado este ano e onde ficam os abrigos."
       ],
       "fontes": [
+        {
+          "titulo": "Monitoramento de secas e impactos no Brasil: novembro de 2026 (Cemaden, 03/12/2026)",
+          "url": "https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/impactos-seca/monitoramento-de-seca-para-o-brasil/monitoramento-de-secas-e-impactos-no-brasil-2013-novembro-2026",
+          "tipo": "oficial"
+        },
         {
           "titulo": "OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos (Agência Brasil, 03/12/2026)",
           "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/omm-super-el-nino-segue-em-2027-e-prolonga-risco-de-eventos-extremos",
